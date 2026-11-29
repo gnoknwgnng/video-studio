@@ -96,6 +96,20 @@ function requireUser(req, res) {
   return u;
 }
 
+// For machine callers (PostCraft): accepts a login session OR the bearer token
+// in VIDEO_STUDIO_SERVICE_TOKEN. Only routes that opt in use this; the rest
+// still need a logged-in user.
+function requireUserOrService(req, res) {
+  const expected = process.env.VIDEO_STUDIO_SERVICE_TOKEN || "";
+  const header = String(req.headers?.authorization || "");
+  const given = header.startsWith("Bearer ") ? header.slice(7).trim() : "";
+  if (expected.length >= 24 && given.length === expected.length &&
+      crypto.timingSafeEqual(Buffer.from(given), Buffer.from(expected))) {
+    return "postcraft-service";
+  }
+  return requireUser(req, res);
+}
+
 // ---------- GitHub ----------
 async function gh(path, opts = {}) {
   if (!process.env.GH_TOKEN) throw new Error("GH_TOKEN is not set in Vercel environment variables");
@@ -114,4 +128,4 @@ async function gh(path, opts = {}) {
 }
 
 module.exports = { OWNER, REPO, WORKFLOW, send, readBody, hashPassword, checkPassword, makeSession,
-                   sessionCookie, currentUser, requireUser, gh };
+                   sessionCookie, currentUser, requireUser, requireUserOrService, gh };

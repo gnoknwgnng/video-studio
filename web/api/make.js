@@ -1,5 +1,5 @@
 // Start a new video: validates the form, then triggers the "Make video" GitHub workflow.
-const { send, readBody, requireUser, gh, OWNER, REPO, WORKFLOW } = require("../lib/core");
+const { send, readBody, requireUserOrService, gh, OWNER, REPO, WORKFLOW } = require("../lib/core");
 
 // allowed values for each option (anything else is ignored)
 const CHOICES = {
@@ -16,7 +16,7 @@ const CHOICES = {
 
 module.exports = async (req, res) => {
   if (req.method !== "POST") return send(res, 405, { error: "Use POST" });
-  const user = requireUser(req, res); if (!user) return;
+  const user = requireUserOrService(req, res); if (!user) return;
   const b = await readBody(req);
   const topic = String(b.topic || "").trim(), notes = String(b.notes || "").trim(), logo = String(b.logo || "").trim();
   if (topic.length < 4 || topic.length > 4000) return send(res, 400, { error: "Please enter at least 4 characters." });

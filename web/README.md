@@ -34,6 +34,7 @@ Passwords must be at least 10 characters. Usernames can use letters, numbers, `.
 | `GH_TOKEN` | the `github_pat_…` token from step 1 |
 | `USERS` | the `add-user` lines joined with commas: `aviral:…:…,friend:…:…` |
 | `SESSION_SECRET` | the output of `make-secret.js` |
+| `VIDEO_STUDIO_SERVICE_TOKEN` | optional: a random string of 24+ characters, used by PostCraft to start videos through `/api/make` (`node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`) |
 | `GH_OWNER` | `gnoknwgnng` (optional; this is the default) |
 | `GH_REPO` | `video-studio` (optional; this is the default) |
 
