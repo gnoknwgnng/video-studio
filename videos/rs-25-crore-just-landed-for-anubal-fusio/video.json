@@ -1,0 +1,226 @@
+{
+  "company": "Anubal Fusion",
+  "url": "https://entrackr.com/snippets/deep-tech-startup-anubal-fusion-raises-rs-25-cr-led-by-rainmatter-speciale-invest-12861899",
+  "language": "en",
+  "voice": "chatterbox:haku",
+  "theme": "light",
+  "music": "upbeat",
+  "music_volume": "low",
+  "subtitles": "kinetic",
+  "colors": {
+    "primary": "#0A74DA",
+    "accent": "#5AB9FF",
+    "alert": "#E53935",
+    "ink": "#111111",
+    "background": "#FFFFFF"
+  },
+  "images": {
+    "logo_domain": ""
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (en): Inertial confinement fusion",
+      "url": "https://en.wikipedia.org/wiki/Inertial_confinement_fusion"
+    },
+    {
+      "title": "Wikipedia (en): List of nuclear fusion companies",
+      "url": "https://en.wikipedia.org/wiki/List_of_nuclear_fusion_companies"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "spotlight",
+      "kicker": "What if your next job is shaping a star on Earth?",
+      "icon": "star",
+      "satellites": [
+        {
+          "icon": "beaker",
+          "label": "lab",
+          "cue": "lab"
+        },
+        {
+          "icon": "laser",
+          "label": "laser",
+          "cue": "laser"
+        },
+        {
+          "icon": "briefcase",
+          "label": "job",
+          "cue": "job"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "star",
+      "caption": "future",
+      "lines": [
+        {
+          "say": "What if your next job is shaping a star on Earth?",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "kicker": "Imagine the lasers that could power the next generation of chips, or the defence systems keeping your city safe.",
+      "caption": "laser power",
+      "caption_em": "chips",
+      "image_query": "high energy laser array in modern lab",
+      "lines": [
+        {
+          "say": "Imagine the lasers that could power the next generation of chips, or the defence systems keeping your city safe.",
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "kicker": "Funding",
+      "value": 25,
+      "prefix": "Rs ",
+      "suffix": "crore",
+      "label": "Funding round",
+      "label_em": "2024",
+      "note": "≈ three million dollars",
+      "cue": "raised",
+      "image_query": "startup office meeting with investors",
+      "lines": [
+        {
+          "say": "In two thousand twenty four Anubal Fusion raised rupees twenty five crore, led by Accel Partners, with participation from the Department of Science and Technology’s Innovation Fund.",
+          "sub": "In 2024 Anubal Fusion raised Rs 25 crore, led by Accel Partners, with participation from the Department of Science & Technology’s Innovation Fund",
+          "seed": 44
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "kicker": "Fueling research",
+      "title": "Partnerships",
+      "nodes": [
+        {
+          "label": "Anubal Fusion",
+          "icon": "rocket",
+          "cue": "fusion"
+        },
+        {
+          "label": "TIFR Hyderabad",
+          "icon": "beaker",
+          "cue": "tifr"
+        },
+        {
+          "label": "DiPOLE Systems",
+          "icon": "laser",
+          "cue": "diPOLE"
+        }
+      ],
+      "lines": [
+        {
+          "say": "The cash fuels its partnership with TIFR Hyderabad’s plasma lab and its use of the UK‑based DiPOLE Systems’ compact DiPOLE‑100 laser.",
+          "seed": 45
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "Fusion paths",
+      "title": "Now & later",
+      "items": [
+        {
+          "label": "Deuterium‑tritium",
+          "icon": "flame",
+          "cue": "today"
+        },
+        {
+          "label": "Proton‑boron‑11",
+          "icon": "atom",
+          "cue": "long"
+        },
+        {
+          "label": "Future reactors",
+          "icon": "factory",
+          "cue": "reaction"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Today they’re firing deuterium‑tritium lasers, while a long‑term goal is the cleaner proton‑boron‑11 reaction.",
+          "sub": "Today they’re firing deuterium‑tritium lasers, while a long‑term goal is the cleaner proton‑boron‑11 reaction",
+          "seed": 46
+        }
+      ]
+    },
+    {
+      "type": "spotlight",
+      "kicker": "But here's the kicker",
+      "icon": "hand",
+      "satellites": [
+        {
+          "icon": "building-2",
+          "label": "rare",
+          "cue": "rare"
+        },
+        {
+          "icon": "building-2",
+          "label": "few",
+          "cue": "few"
+        },
+        {
+          "icon": "building-2",
+          "label": "world",
+          "cue": "world"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "rare",
+      "caption": "only handful",
+      "lines": [
+        {
+          "say": "But here’s the kicker: Anubal is one of only a handful of companies worldwide chasing proton‑boron‑11, making it a truly rare venture.",
+          "seed": 47
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "New roles",
+      "title": "Jobs",
+      "items": [
+        {
+          "label": "Optics",
+          "icon": "eye",
+          "cue": "optics"
+        },
+        {
+          "label": "Laser engineering",
+          "icon": "wrench",
+          "cue": "laser"
+        },
+        {
+          "label": "C++ control",
+          "icon": "code",
+          "cue": "c++"
+        }
+      ],
+      "lines": [
+        {
+          "say": "That rarity translates into new roles in optics, laser engineering, and real‑time C++ control – skills you can start polishing now.",
+          "seed": 48
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Your next star‑making job",
+      "tagline_em": "awaits",
+      "logo_cue": "star",
+      "tagline_cue": "your",
+      "image_query": "young engineer looking at a laser apparatus",
+      "lines": [
+        {
+          "say": "So if you’re eyeing the next star‑making job, remember that rupees twenty five crore just landed on a laser‑fusion startup.",
+          "sub": "So if you’re eyeing the next star‑making job, remember that Rs 25 crore just landed on a laser‑fusion startup",
+          "seed": 49
+        }
+      ]
+    }
+  ]
+}
