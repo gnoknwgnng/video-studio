@@ -1,0 +1,8 @@
+Imagine your phone talking to a satellite from a street pole.
+That could bring real broadband to villages where fiber never reached.
+On Nov 5, TRAI proposed letting operators buy satellite capacity and mount tiny antennas on existing mobile towers.
+Instead of each home needing a $600‑$2,000 dish, the tower shares the cost across dozens of users, slashing per‑user fees.
+Phones could connect directly to the satellite for back‑haul or even for direct‑to‑device service, bypassing any fibre link.
+But the catch is satellite bandwidth still costs a lot, so prices may stay steep for now.
+If you learn telecom‑grade networking and satellite APIs this month, you’ll be ready for the new integration jobs.
+So that street‑pole phone could be the next gateway to the sky.

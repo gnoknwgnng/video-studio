@@ -1,0 +1,178 @@
+{
+  "company": "TRAI",
+  "url": "",
+  "language": "en",
+  "voice": "chatterbox:haku",
+  "theme": "light",
+  "music": "upbeat",
+  "music_volume": "low",
+  "subtitles": "kinetic",
+  "colors": {
+    "primary": "#0A74DA",
+    "accent": "#5AA9E6",
+    "alert": "#D9534F",
+    "ink": "#111111",
+    "background": "#F9F9F9"
+  },
+  "images": {
+    "logo_domain": "trai.gov.in"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (en): Telecommunications in India",
+      "url": "https://en.wikipedia.org/wiki/Telecommunications_in_India"
+    },
+    {
+      "title": "Wikipedia (en): Satellite internet access",
+      "url": "https://en.wikipedia.org/wiki/Satellite_internet_access"
+    },
+    {
+      "title": "Wikipedia (en): Telecom Regulatory Authority of India",
+      "url": "https://en.wikipedia.org/wiki/Telecom_Regulatory_Authority_of_India"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "spotlight",
+      "kicker": "New model",
+      "title": "Satellites via towers",
+      "icon": "satellite",
+      "satellites": [
+        {
+          "icon": "tower-control",
+          "label": "tower",
+          "cue": "tower"
+        },
+        {
+          "icon": "phone",
+          "label": "phone",
+          "cue": "phone"
+        },
+        {
+          "icon": "network",
+          "label": "backhaul",
+          "cue": "backhaul"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "satellite",
+      "caption": "Satellites via towers",
+      "lines": [
+        {
+          "say": "Imagine your phone talking to a satellite from a street pole.",
+          "seed": 42,
+          "cue": "Imagine"
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "kicker": "Where",
+      "title": "India rollout",
+      "places": [
+        {
+          "country": "India",
+          "label": "India",
+          "cue": "India"
+        }
+      ],
+      "lines": [
+        {
+          "say": "On November fifth, TRAI unveiled a plan to mount tiny antennas on existing mobile towers across the country.",
+          "sub": "On Nov 5, TRAI unveiled a plan to mount tiny antennas on existing mobile towers across the country.",
+          "seed": 43,
+          "cue": "November"
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "kicker": "Scale",
+      "value": 1337.54,
+      "prefix": "over",
+      "suffix": "million",
+      "label": "subscribers",
+      "label_em": "telecom",
+      "note": "as of April twenty twenty six",
+      "cue": "over",
+      "image_query": "Indian telecom tower landscape",
+      "lines": [
+        {
+          "say": "India already has over one point three three seven million telecom subscribers, so the potential reach is massive.",
+          "sub": "India already has over 1,337.54 million telecom subscribers, so the potential reach is massive.",
+          "seed": 44,
+          "cue": "over"
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "kicker": "How it works",
+      "title": "From capacity to connection",
+      "nodes": [
+        {
+          "label": "Buy capacity",
+          "sub": "Operators purchase satellite bandwidth",
+          "icon": "shopping-bag",
+          "cue": "Operators"
+        },
+        {
+          "label": "Mount antenna",
+          "sub": "Small dish on tower",
+          "icon": "antenna",
+          "cue": "antenna"
+        },
+        {
+          "label": "Phone connects",
+          "sub": "Direct satellite link",
+          "icon": "phone",
+          "cue": "phones"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Operators can buy satellite capacity, attach a small antenna to a tower, and phones can link straight to the satellite, bypassing fibre.",
+          "seed": 45,
+          "cue": "Operators"
+        }
+      ]
+    },
+    {
+      "type": "gauge",
+      "kicker": "Cost",
+      "title": "Bandwidth price hurdle",
+      "value": 70,
+      "suffix": "/100",
+      "zones": [
+        "low",
+        "mid",
+        "high"
+      ],
+      "label": "price level",
+      "label_em": "high",
+      "cue": "But",
+      "lines": [
+        {
+          "say": "But satellite bandwidth stays pricey, meaning users may still see steep bills for now.",
+          "seed": 46,
+          "cue": "But"
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Add satellite networking",
+      "tagline_em": "this month",
+      "logo_cue": "satellite",
+      "tagline_cue": "Add",
+      "image_query": "person learning on laptop with satellite diagram",
+      "lines": [
+        {
+          "say": "So, which satellite networking skill will you add this month to ride the shift?",
+          "seed": 47,
+          "cue": "So"
+        }
+      ]
+    }
+  ]
+}
