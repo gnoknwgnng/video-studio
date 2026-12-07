@@ -1,0 +1,9 @@
+What if AI could read your DNA to catch cancer fast?
+You could get a diagnosis earlier, potentially saving time and money.
+Hospitals might offer that speed while managing costs.
+First, a tiny blood sample is sequenced, reading the A‑T‑C‑G code.
+Then AI analyzes the patterns, similar to how AI scans pathology slides for breast and colorectal tumors.
+The test aims to be more affordable and provide quicker results.
+DNA‑nanoball sequencing is cheap but produces short reads, which can limit some genomic analyses and may require additional computational methods.
+That means the approach could be fast and affordable without relying on hype about market valuations.
+So next time you wonder about AI and DNA, remember the quiet breakthrough that could catch cancer early.

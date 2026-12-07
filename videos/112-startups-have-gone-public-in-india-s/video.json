@@ -1,0 +1,188 @@
+{
+  "company": "4baseCare",
+  "url": "https://yourstory.com/2026/12/shantha-rangaswamy-indian-women-cricket-4basecare-cancer-data-diagnostic-tests",
+  "language": "en",
+  "voice": "chatterbox:haku",
+  "theme": "light",
+  "music": "upbeat",
+  "music_volume": "low",
+  "subtitles": "kinetic",
+  "colors": {
+    "primary": "#1A73E8",
+    "accent": "#8AB4F8",
+    "alert": "#EA4335",
+    "ink": "#202124",
+    "background": "#FFFFFF"
+  },
+  "images": {
+    "logo_domain": "4basecare.com"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (en): Artificial intelligence in healthcare",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"
+    },
+    {
+      "title": "Wikipedia (en): DNA sequencing",
+      "url": "https://en.wikipedia.org/wiki/DNA_sequencing"
+    },
+    {
+      "title": "Wikipedia (en): Air India Flight 171",
+      "url": "https://en.wikipedia.org/wiki/Air_India_Flight_171"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "spotlight",
+      "kicker": "What if",
+      "title": "AI reads DNA",
+      "icon": "dna",
+      "satellites": [
+        {
+          "icon": "brain",
+          "label": "AI",
+          "cue": "ai"
+        },
+        {
+          "icon": "microscope",
+          "label": "cancer",
+          "cue": "cancer"
+        },
+        {
+          "icon": "database-zap",
+          "label": "fast",
+          "cue": "fast"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "fast",
+      "lines": [
+        {
+          "say": "What if AI could read your DNA to catch cancer fast?",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "kicker": "How it works",
+      "title": "From sample to answer",
+      "nodes": [
+        {
+          "label": "Blood sample",
+          "icon": "test-tube",
+          "cue": "sample"
+        },
+        {
+          "label": "Sequencing A T C G",
+          "icon": "dna",
+          "cue": "sequencing"
+        },
+        {
+          "label": "AI pattern analysis",
+          "icon": "brain",
+          "cue": "analysis"
+        }
+      ],
+      "lines": [
+        {
+          "say": "First, a tiny blood sample is sequenced, reading the A‑T‑C‑G code. Then AI analyzes the patterns, similar to how AI scans pathology slides for breast and colorectal tumors.",
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "Why it matters",
+      "title": "Benefits",
+      "items": [
+        {
+          "label": "Affordable",
+          "icon": "dollar-sign",
+          "cue": "affordable"
+        },
+        {
+          "label": "Quicker results",
+          "icon": "clock",
+          "cue": "quicker"
+        },
+        {
+          "label": "Hospital ready",
+          "icon": "hospital",
+          "cue": "results"
+        }
+      ],
+      "lines": [
+        {
+          "say": "The test aims to be more affordable and provide quicker results.",
+          "seed": 44
+        }
+      ]
+    },
+    {
+      "type": "bubbles",
+      "kicker": "Tech trade‑off",
+      "title": "Cost vs read length",
+      "unit": "",
+      "items": [
+        {
+          "label": "Cheap nanoball seq",
+          "value": 70,
+          "display": "Low cost",
+          "icon": "test-tube",
+          "cue": "cheap"
+        },
+        {
+          "label": "Short reads limit",
+          "value": 30,
+          "display": "Limited scope",
+          "icon": "triangle-alert",
+          "cue": "limit"
+        }
+      ],
+      "note": "DNA‑nanoball sequencing is cheap but produces short reads, which can limit some genomic analyses.",
+      "lines": [
+        {
+          "say": "DNA‑nanoball sequencing is cheap but produces short reads, which can limit some genomic analyses and may require additional computational methods.",
+          "seed": 45
+        }
+      ]
+    },
+    {
+      "type": "reveal",
+      "kicker": "Beyond the hype",
+      "title": "Fast, affordable diagnostics",
+      "before": {
+        "label": "IPO hype",
+        "image_query": "stock market ticker screen",
+        "cue": "hype"
+      },
+      "after": {
+        "label": "AI‑DNA test",
+        "image_query": "lab technician looking at DNA screen",
+        "cue": "test"
+      },
+      "caption": "Fast and affordable without the market buzz",
+      "lines": [
+        {
+          "say": "That means the approach could be fast and affordable without relying on hype about market valuations.",
+          "seed": 46
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Your next skill?",
+      "tagline_em": "What data skill are you sharpening this month?",
+      "logo_cue": "quiet",
+      "tagline_cue": "skill",
+      "image_query": "person studying data on laptop",
+      "lines": [
+        {
+          "say": "So next time you wonder about AI and DNA, remember the quiet breakthrough that could catch cancer early. What data skill are you sharpening this month?",
+          "seed": 47
+        }
+      ]
+    }
+  ]
+}
