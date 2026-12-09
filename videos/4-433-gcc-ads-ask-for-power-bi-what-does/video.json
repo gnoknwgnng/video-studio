@@ -1,0 +1,208 @@
+{
+  "company": "Power BI",
+  "url": "",
+  "language": "en",
+  "voice": "chatterbox:haku",
+  "theme": "light",
+  "music": "upbeat",
+  "music_volume": "low",
+  "subtitles": "kinetic",
+  "colors": {
+    "primary": "#0078D4",
+    "accent": "#5B9BD5",
+    "alert": "#D9534F",
+    "ink": "#212121",
+    "background": "#FFFFFF"
+  },
+  "images": {
+    "logo_domain": "microsoft.com"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (en): Microsoft Power BI",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Power_BI"
+    },
+    {
+      "title": "Wikipedia (en): ServiceNow",
+      "url": "https://en.wikipedia.org/wiki/ServiceNow"
+    },
+    {
+      "title": "Wikipedia (en): Apache Kafka",
+      "url": "https://en.wikipedia.org/wiki/Apache_Kafka"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "number",
+      "kicker": "GCC demand",
+      "value": 4433,
+      "prefix": "",
+      "suffix": "",
+      "percent": false,
+      "label": "job ads",
+      "label_em": "Power BI",
+      "note": "",
+      "cue": "four",
+      "image_query": "Gulf Cooperation Council map with numbers",
+      "lines": [
+        {
+          "say": "About four thousand four hundred thirty three job ads in the GCC are looking for Power BI experts right now.",
+          "sub": "About 4,433 job ads in the GCC are looking for Power BI experts right now.",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "kicker": "Cash flow",
+      "caption": "Analytics boom",
+      "caption_em": "premium",
+      "image_query": "city skyline with money symbols",
+      "lines": [
+        {
+          "say": "In a region pouring cash into analytics, that skill can land you a premium paycheck.",
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "type": "spotlight",
+      "kicker": "Power BI leads",
+      "title": "Dashboards",
+      "icon": "pie-chart",
+      "satellites": [
+        {
+          "icon": "dollar-sign",
+          "label": "Finance",
+          "cue": "finance"
+        },
+        {
+          "icon": "amphora",
+          "label": "Oil & gas",
+          "cue": "oil"
+        },
+        {
+          "icon": "phone",
+          "label": "Telecom",
+          "cue": "telecom"
+        },
+        {
+          "icon": "landmark",
+          "label": "Government",
+          "cue": "government"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "tops",
+      "caption": "top demand",
+      "lines": [
+        {
+          "say": "Power BI tops the board with those ads, covering dashboards across finance, oil & gas, telecom and government.",
+          "seed": 44
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "Workflow tools",
+      "title": "ServiceNow & Salesforce",
+      "items": [
+        {
+          "label": "ServiceNow",
+          "icon": "cloud",
+          "cue": "ServiceNow"
+        },
+        {
+          "label": "Salesforce",
+          "icon": "users",
+          "cue": "Salesforce"
+        },
+        {
+          "label": "ServiceNow",
+          "icon": "cloud",
+          "cue": "ServiceNow"
+        }
+      ],
+      "lines": [
+        {
+          "say": "ServiceNow and Salesforce also generate thousands of job ads, driving workflow projects across the Gulf.",
+          "seed": 45
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "Real‑time & AI",
+      "title": "Kafka & Databricks",
+      "tiles": [
+        {
+          "label": "Kafka",
+          "icon": "database",
+          "image_query": "server room with streaming data",
+          "cue": "Kafka"
+        },
+        {
+          "label": "Databricks",
+          "icon": "sparkles",
+          "image_query": "data lakehouse visualization",
+          "cue": "Databricks"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Kafka and Databricks appear in many listings, signaling a surge in real‑time and AI pipelines.",
+          "seed": 46
+        }
+      ]
+    },
+    {
+      "type": "reveal",
+      "kicker": "Origins",
+      "title": "From Excel to Power BI",
+      "before": {
+        "label": "Excel add‑ins",
+        "image_query": "excel spreadsheet with add‑ins",
+        "cue": "Excel"
+      },
+      "after": {
+        "label": "Power BI",
+        "image_query": "power bi dashboard",
+        "cue": "Power"
+      },
+      "caption": "not brand new",
+      "lines": [
+        {
+          "say": "But here's the catch – Power BI actually grew out of Excel add‑ins, not a brand‑new product.",
+          "seed": 47
+        }
+      ]
+    },
+    {
+      "type": "broll",
+      "kicker": "Skill up",
+      "caption": "Learn this month",
+      "caption_em": "better pay",
+      "video_query": "person coding data dashboard on laptop",
+      "lines": [
+        {
+          "say": "Learn any of these tools this month and you’ll be in demand, with better pay on the table.",
+          "seed": 48
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Your next hire",
+      "tagline_em": "Skill up now",
+      "logo_cue": "tool",
+      "tagline_cue": "start",
+      "image_query": "person pointing at laptop screen",
+      "lines": [
+        {
+          "say": "So, which tool will you start mastering right now?",
+          "seed": 49
+        }
+      ]
+    }
+  ]
+}
