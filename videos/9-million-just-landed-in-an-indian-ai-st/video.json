@@ -1,0 +1,254 @@
+{
+  "company": "Curium",
+  "url": "",
+  "language": "en",
+  "voice": "chatterbox:haku",
+  "theme": "light",
+  "music": "upbeat",
+  "music_volume": "low",
+  "subtitles": "kinetic",
+  "colors": {
+    "primary": "#1A73E8",
+    "accent": "#8AB4F8",
+    "alert": "#EA4335",
+    "ink": "#202124",
+    "background": "#FFFFFF"
+  },
+  "images": {
+    "logo_domain": "curium.ai"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (en): Artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    },
+    {
+      "title": "Wikipedia (en): Search engine optimization",
+      "url": "https://en.wikipedia.org/wiki/Search_engine_optimization"
+    },
+    {
+      "title": "Wikipedia (en): Venture capital",
+      "url": "https://en.wikipedia.org/wiki/Venture_capital"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "spotlight",
+      "kicker": "Funding",
+      "title": "$9M",
+      "icon": "dollar-sign",
+      "satellites": [
+        {
+          "icon": "building",
+          "label": "GC",
+          "cue": "fresh"
+        },
+        {
+          "icon": "building",
+          "label": "Nexus",
+          "cue": "funding"
+        },
+        {
+          "icon": "rocket",
+          "label": "Seed",
+          "cue": "AI"
+        },
+        {
+          "icon": "chart-line",
+          "label": "AI",
+          "cue": "startup"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "fresh",
+      "caption": "seed round",
+      "lines": [
+        {
+          "say": "A fresh round of funding has just been secured by an Indian AI startup.",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "type": "photo",
+      "kicker": "Invisible",
+      "caption": "No brand",
+      "caption_em": "Missing",
+      "image_query": "empty search results on laptop",
+      "lines": [
+        {
+          "say": "If your brand isn’t showing up in AI chat tools like ChatGPT, many potential customers may never see it.",
+          "cue": "brand",
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "Cost",
+      "title": "Missed",
+      "items": [
+        {
+          "label": "customers",
+          "icon": "users",
+          "cue": "customers"
+        },
+        {
+          "label": "revenue",
+          "icon": "dollar-sign",
+          "cue": "revenue"
+        },
+        {
+          "label": "loss",
+          "icon": "trending-down",
+          "cue": "lost"
+        }
+      ],
+      "lines": [
+        {
+          "say": "That can translate into missed customers and lost revenue.",
+          "seed": 44
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "kicker": "Origin",
+      "title": "Curium",
+      "places": [
+        {
+          "country": "India",
+          "label": "Bangalore",
+          "cue": "Bangalore"
+        }
+      ],
+      "lines": [
+        {
+          "say": "The Bangalore‑based company, Curium, announced the new funding, with participation from venture firms.",
+          "seed": 45
+        }
+      ]
+    },
+    {
+      "type": "spotlight",
+      "kicker": "AI Search",
+      "title": "Optimise",
+      "icon": "search",
+      "satellites": [
+        {
+          "icon": "brain",
+          "label": "Optimise",
+          "cue": "optimise"
+        },
+        {
+          "icon": "brain",
+          "label": "ChatGPT",
+          "cue": "ChatGPT"
+        },
+        {
+          "icon": "brain",
+          "label": "Google",
+          "cue": "Google"
+        },
+        {
+          "icon": "sparkles",
+          "label": "Features",
+          "cue": "features"
+        }
+      ],
+      "mood": "good",
+      "climax_cue": "optimise",
+      "lines": [
+        {
+          "say": "Their AI‑powered search solution helps optimise content so brands are more likely to appear in AI‑driven search results such as ChatGPT, Google’s AI features, and other large language model interfaces.",
+          "seed": 46
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "kind": "column",
+      "kicker": "Clients",
+      "title": "Growth",
+      "unit": "",
+      "source": "",
+      "highlight": "",
+      "data": [
+        {
+          "label": "Current",
+          "value": 20,
+          "icon": "users",
+          "cue": "expand"
+        },
+        {
+          "label": "Goal",
+          "value": 100,
+          "icon": "users",
+          "cue": "enterprise"
+        }
+      ],
+      "lines": [
+        {
+          "say": "With this capital they plan to expand their enterprise client base significantly over the next year.",
+          "seed": 47
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "Skill",
+      "title": "Boost",
+      "items": [
+        {
+          "label": "copy",
+          "icon": "pen-tool",
+          "cue": "copy"
+        },
+        {
+          "label": "prompt",
+          "icon": "message-square",
+          "cue": "prompt"
+        },
+        {
+          "label": "career",
+          "icon": "briefcase",
+          "cue": "career"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Mastering AI‑friendly copy and prompt‑tuning can boost your visibility and even open new career opportunities.",
+          "seed": 48
+        }
+      ]
+    },
+    {
+      "type": "broll",
+      "kicker": "Learn",
+      "caption": "SEO now",
+      "caption_em": "",
+      "video_query": "person typing SEO on laptop",
+      "lines": [
+        {
+          "say": "Learn the new SEO rules now, and your brand—or your career—will be easier to find.",
+          "cue": "Learn",
+          "seed": 49
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Fresh funding, fresh chances",
+      "tagline_em": "Now visible",
+      "logo_cue": "fresh",
+      "tagline_cue": "fresh",
+      "image_query": "brand appearing in ChatGPT results",
+      "lines": [
+        {
+          "say": "A fresh round of funding could turn an invisible brand into a searchable reality. Fresh, right?",
+          "seed": 50
+        }
+      ]
+    }
+  ]
+}
