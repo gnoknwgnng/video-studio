@@ -1,0 +1,205 @@
+{
+  "company": "Analytics India Magazine",
+  "url": "https://analyticsindiamag.com/gcc/tier-2-cities-gccs-2026",
+  "language": "en",
+  "voice": "chatterbox:haku",
+  "theme": "light",
+  "music": "news",
+  "music_volume": "low",
+  "subtitles": "kinetic",
+  "colors": {
+    "primary": "#1A73E8",
+    "accent": "#8AB4F8",
+    "alert": "#EA4335",
+    "ink": "#202124",
+    "background": "#FFFFFF"
+  },
+  "images": {
+    "logo_domain": "analyticsindiamag.com"
+  },
+  "sources": [
+    {
+      "title": "Wikipedia (en): Gulf Cooperation Council",
+      "url": "https://en.wikipedia.org/wiki/Gulf_Cooperation_Council"
+    },
+    {
+      "title": "Wikipedia (en): Employment agency",
+      "url": "https://en.wikipedia.org/wiki/Employment_agency"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "photo",
+      "kicker": "Surprise",
+      "caption": "Only four percent of GCC jobs",
+      "caption_em": "",
+      "image_query": "graph showing low percentage",
+      "lines": [
+        {
+          "say": "Only four percent of GCC jobs land in tier‑two cities—yet Coimbatore exploded by one‑sixty percent.",
+          "sub": "Only 4% of GCC jobs land in tier-2 cities—yet Coimbatore exploded by 160%",
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "kicker": "Surge",
+      "value": 160,
+      "percent": true,
+      "label": "Coimbatore job ads",
+      "label_em": "Coimbatore surge",
+      "note": "",
+      "cue": "Coimbatore",
+      "image_query": "Coimbatore city office building",
+      "lines": [
+        {
+          "say": "Coimbatore job ads jumped one‑sixty percent in the second half of twenty twenty‑six.",
+          "sub": "Coimbatore job ads jumped 160% in H2 2026",
+          "seed": 43
+        }
+      ]
+    },
+    {
+      "type": "map",
+      "kicker": "Hotspots",
+      "title": "Growth hubs",
+      "places": [
+        {
+          "country": "India",
+          "label": "Coimbatore",
+          "value": "",
+          "cue": "Coimbatore"
+        },
+        {
+          "country": "India",
+          "label": "Thiruvananthapuram",
+          "value": "",
+          "cue": "Thiruvananthapuram"
+        },
+        {
+          "country": "India",
+          "label": "Hyderabad",
+          "value": "",
+          "cue": "Hyderabad"
+        },
+        {
+          "country": "India",
+          "label": "Bengaluru",
+          "value": "",
+          "cue": "Bengaluru"
+        }
+      ],
+      "lines": [
+        {
+          "say": "The biggest spikes are in Coimbatore, Thiruvananthapuram, and Hyderabad, while Bengaluru still dominates the market.",
+          "sub": "The biggest spikes are in Coimbatore, Thiruvananthapuram, and Hyderabad, while Bengaluru still dominates the market",
+          "seed": 44
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "kind": "donut",
+      "kicker": "Ad distribution",
+      "title": "Tier‑2 vs metros",
+      "unit": "%",
+      "source": "Analytics India Magazine",
+      "highlight": "Tier‑2",
+      "data": [
+        {
+          "label": "Tier‑2",
+          "value": 4,
+          "icon": "map-pin",
+          "cue": "Tier‑2"
+        },
+        {
+          "label": "Metros",
+          "value": 96,
+          "icon": "building",
+          "cue": "Metros"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Only four percent of GCC ads named a tier‑two city, leaving ninety‑six percent stuck in metros.",
+          "sub": "Only 4% of GCC ads named a tier-2 city, 96% in metros",
+          "seed": 45
+        }
+      ]
+    },
+    {
+      "type": "icons",
+      "kicker": "Benefits",
+      "title": "Why tier‑two matters",
+      "items": [
+        {
+          "label": "Lower pay",
+          "icon": "wallet",
+          "cue": "Lower"
+        },
+        {
+          "label": "College proximity",
+          "icon": "graduation-cap",
+          "cue": "College"
+        },
+        {
+          "label": "Equity offers",
+          "icon": "gift",
+          "cue": "Equity"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Tier‑two talent means lower salaries, close‑by colleges, and even equity offers.",
+          "sub": "Tier-2 talent means lower salaries, close‑by colleges, and even equity offers",
+          "seed": 46
+        }
+      ]
+    },
+    {
+      "type": "flow",
+      "kicker": "Shift",
+      "title": "How firms are moving",
+      "nodes": [
+        {
+          "label": "Satellite sites",
+          "icon": "building",
+          "cue": "Satellite"
+        },
+        {
+          "label": "Talent pool",
+          "icon": "users",
+          "cue": "Talent"
+        },
+        {
+          "label": "Cheaper hires",
+          "icon": "wallet",
+          "cue": "Cheaper"
+        }
+      ],
+      "lines": [
+        {
+          "say": "Big firms like Ford and Pfizer are opening satellite sites, swelling the talent pool, so founders can hire cheaper, local engineers.",
+          "sub": "Big firms like Ford and Pfizer are opening satellite sites, swelling the talent pool, so founders can hire cheaper, local engineers",
+          "seed": 47
+        }
+      ]
+    },
+    {
+      "type": "end",
+      "tagline": "Hire smarter, hire tier‑two",
+      "tagline_em": "",
+      "logo_cue": "Ready",
+      "tagline_cue": "Hire",
+      "image_query": "Coimbatore tech campus",
+      "lines": [
+        {
+          "say": "Ready to tap Coimbatore’s talent? Hire smarter, hire tier‑two.",
+          "sub": "Ready to tap Coimbatore’s talent? Hire smarter, hire tier-two",
+          "seed": 48
+        }
+      ]
+    }
+  ]
+}
